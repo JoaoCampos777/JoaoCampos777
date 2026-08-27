@@ -28,7 +28,7 @@ Monitora anúncios novos da OLX e pontua o texto de cada um para separar venda d
 
 Sistema web para registro e acompanhamento de ocorrências operacionais, nascido da minha vivência em central de atendimento.
 
-#### [Nokotuber](https://github.com/JoaoCampos777/nokotuber)
+#### Nokotuber
 `Tauri 2` `Svelte` `TypeScript` `Rust`
 
 Aplicativo desktop de PNGTuber: avatar 2D que reage ao microfone, para streamers.
